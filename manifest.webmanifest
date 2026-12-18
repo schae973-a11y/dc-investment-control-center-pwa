@@ -1,0 +1,21 @@
+{
+  "id": "./",
+  "name": "DC Investment Control Center",
+  "short_name": "DC Control",
+  "description": "DC 연금계좌 투자 관리 대시보드",
+  "lang": "ko-KR",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#101827",
+  "theme_color": "#101827",
+  "icons": [
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
